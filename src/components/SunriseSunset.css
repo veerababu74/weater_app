@@ -1,0 +1,107 @@
+.sunrise-sunset {
+  margin-top: 20px;
+}
+
+.sunrise-sunset .section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.ss-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.ss-arc-container {
+  width: 100%;
+  max-width: 280px;
+}
+
+.ss-svg {
+  width: 100%;
+  height: auto;
+}
+
+.ss-times {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+}
+
+.ss-time-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ss-icon {
+  flex-shrink: 0;
+}
+
+.sunrise-glow {
+  color: #fbbf24;
+}
+
+.sunset-glow {
+  color: #f97316;
+}
+
+.ss-time-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.ss-time-label {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ss-time-value {
+  font-size: 0.95rem;
+  color: white;
+  font-weight: 600;
+}
+
+.ss-duration {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 14px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+}
+
+.ss-duration-label {
+  font-size: 0.65rem;
+  color: rgba(255, 255, 255, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ss-duration-value {
+  font-size: 0.9rem;
+  color: white;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .ss-times {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .ss-time-item {
+    width: 100%;
+    justify-content: center;
+  }
+  .ss-duration {
+    width: 100%;
+  }
+}

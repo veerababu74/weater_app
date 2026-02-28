@@ -1,0 +1,183 @@
+.daily-forecast {
+  margin-top: 20px;
+}
+
+.daily-forecast .section-title {
+  margin-bottom: 14px;
+}
+
+.daily-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.daily-item {
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.daily-item:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.daily-item.expanded {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.daily-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.daily-day-col {
+  display: flex;
+  flex-direction: column;
+  min-width: 110px;
+}
+
+.daily-day {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: white;
+}
+
+.daily-date-sub {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.daily-icon-col {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 100px;
+}
+
+.daily-icon {
+  width: 36px;
+  height: 36px;
+}
+
+.daily-pop {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.75rem;
+  color: #60a5fa;
+  min-width: 40px;
+}
+
+.daily-temp-col {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.daily-temp-min {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.5);
+  min-width: 36px;
+  text-align: right;
+}
+
+.daily-temp-max {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: white;
+  min-width: 36px;
+}
+
+.daily-temp-bar {
+  flex: 1;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+  position: relative;
+  min-width: 80px;
+}
+
+.daily-temp-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #60a5fa, #f59e0b);
+}
+
+.daily-expand-icon {
+  color: rgba(255, 255, 255, 0.4);
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.daily-expand-icon.rotated {
+  transform: rotate(180deg);
+}
+
+/* Expanded detail */
+.daily-detail {
+  overflow: hidden;
+}
+
+.daily-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding-top: 12px;
+  margin-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.daily-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.detail-label {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-value {
+  font-size: 0.85rem;
+  color: white;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+@media (max-width: 768px) {
+  .daily-main {
+    flex-wrap: wrap;
+  }
+  .daily-day-col {
+    min-width: 80px;
+  }
+  .daily-icon-col {
+    min-width: auto;
+  }
+  .daily-detail-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .daily-temp-bar {
+    min-width: 50px;
+  }
+  .daily-day-col {
+    min-width: 65px;
+  }
+  .daily-item {
+    padding: 8px 10px;
+  }
+}

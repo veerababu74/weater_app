@@ -1,0 +1,74 @@
+.uv-index {
+  margin-top: 20px;
+}
+
+.uv-index .section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.uv-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.uv-gauge {
+  position: relative;
+  width: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.uv-arc {
+  width: 100%;
+}
+
+.uv-svg {
+  width: 100%;
+  height: auto;
+}
+
+.uv-value-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -30px;
+}
+
+.uv-value {
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.uv-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.uv-advice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  width: 100%;
+}
+
+.uv-advice svg {
+  color: #facc15;
+  flex-shrink: 0;
+}
+
+.uv-advice span {
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.7);
+}

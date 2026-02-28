@@ -1,0 +1,146 @@
+.air-quality {
+  margin-top: 20px;
+}
+
+.air-quality .section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.aqi-main {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.aqi-indicator {
+  flex-shrink: 0;
+}
+
+.aqi-circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px solid;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.aqi-number {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.aqi-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.aqi-bar-container {
+  flex: 1;
+}
+
+.aqi-bar {
+  position: relative;
+  height: 8px;
+  background: linear-gradient(90deg, #4ade80, #a3e635, #facc15, #f97316, #ef4444);
+  border-radius: 4px;
+  overflow: visible;
+}
+
+.aqi-bar-fill {
+  position: absolute;
+  top: -4px;
+  left: 0;
+  height: 16px;
+  width: 4px;
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+
+.aqi-bar-markers {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+}
+
+.aqi-bar-markers span {
+  font-size: 0.6rem;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.pollutants-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.pollutant-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+.pollutant-name {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 500;
+}
+
+.pollutant-value {
+  font-size: 1.05rem;
+  color: white;
+  font-weight: 700;
+}
+
+.pollutant-unit {
+  font-size: 0.65rem;
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.pollutant-bar {
+  height: 3px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  margin-top: 4px;
+}
+
+.pollutant-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #60a5fa, #a78bfa);
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+  .aqi-main {
+    flex-direction: column;
+  }
+  .pollutants-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .pollutants-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .aqi-circle {
+    width: 76px;
+    height: 76px;
+  }
+  .aqi-number {
+    font-size: 1.6rem;
+  }
+}
